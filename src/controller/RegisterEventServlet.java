@@ -1,0 +1,1 @@
+// RegisterEventServlet.java placeholder

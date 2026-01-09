@@ -1,0 +1,1 @@
+// RegistrationCountServlet.java placeholder
